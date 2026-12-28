@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
-  "url": "https://drive.google.com/file/d/1HeeBBsb1TiYLFVNpz_YoNxx5YpZ_z7uG/view?usp=sharing",
-  "changelog": "56 Daily & Pro Challenges, iOS 27 Liquid Glass UI, Terms & Conditions with V4 Coming Soon & Feedback, Fixed Car Audio & Garage Sync"
+  "version": "3.2.0",
+  "url": "https://drive.google.com/file/d/1XSSMvH7-GGQfs4cyAH-NwRu7u07gVSjz/view?usp=sharing",
+  "changelog": "NEW:\n• BMW M4 Razor added as Free Starter Car (#01) with custom engine audio\n\nBUG FIXES:\n• Fixed car orientation (180° rotation) on highway\n• Fixed floating wheel issue & aligned pivots\n\nIMPROVEMENTS:\n• Realistic wheel spin & front steering movement\n• Smooth mobile touch scrolling & UI polish"
 }
