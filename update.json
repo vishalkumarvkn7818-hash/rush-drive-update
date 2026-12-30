@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
-  "url": "https://drive.google.com/file/d/1XSSMvH7-GGQfs4cyAH-NwRu7u07gVSjz/view?usp=sharing",
-  "changelog": "NEW:\n• BMW M4 Razor added as Free Starter Car (#01) with custom engine audio\n\nBUG FIXES:\n• Fixed car orientation (180° rotation) on highway\n• Fixed floating wheel issue & aligned pivots\n\nIMPROVEMENTS:\n• Realistic wheel spin & front steering movement\n• Smooth mobile touch scrolling & UI polish"
+  "version": "4.0.0",
+  "url": "https://drive.google.com/file/d/1ttfOQS-t_l1UtPkfyxyjP5I58anm6GSl/view?usp=sharing",
+  "changelog": "RUSH DRIVE V4.0.0 (EARLY ACCESS) IS HERE!\n\n- NEW LIQUID GLASS UI: Redesigned Full-Screen Command Hub with clean mode cards, aligned lobby controls, and smooth selection menus.\n- NEW CUSTOM ROOM (PREVIEW): Create rooms with 1v1, 2v2, 3v3, 4v4, and FFA formats, Team A vs Team B battles, AI Bots, and custom match rules.\n- 6 DISTINCT TRACKS & WORLD PROPS: Race across Highway, Mumbai Sea-Link, Tokyo Neon Tunnels (with echo reverb), Desert Canyon, Alpine Snow, and the Ultra-Wide Airport Runway with Toll Plaza VIP Gates & Stunt Ramps.\n- NEW GAME MODES: Classic Sprint Race, 1/4 Mile Drag Race, 1v1 Street Boss Battle, Drift Zone, Ghost Race, Free Roam, Slipstream Drafting, and Police Chase V2 Roadblocks.\n- REALISTIC COLLISIONS & 3D FINISH ARCH: Upgraded car-to-car ramming physics with impact SFX, camera shake, spark flashes, realistic traffic bump physics, real 3D rival/traffic models, and a 3D Checkered Finish Line.\n- VISUAL & STABILITY FIXES: Cleaned up BMW M4 Razor visuals and improved overall performance.\n\nNote: Version 4.0 is currently in Early Access. Full online multiplayer and final V4.0 polish are actively in progress and will arrive very soon!"
 }
